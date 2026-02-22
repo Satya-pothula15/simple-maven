@@ -1,0 +1,6 @@
+projectKey=Devopsevng1
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=Devopsevng1
+ceTaskId=788b840a-9490-42c5-8cf3-fc93a1961daf
+ceTaskUrl=http://localhost:9000/api/ce/task?id=788b840a-9490-42c5-8cf3-fc93a1961daf
